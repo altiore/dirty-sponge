@@ -1,0 +1,15 @@
+syntax = "proto3";
+package pacts;
+
+service Minute {
+    rpc SayHello (MinuteReq) returns (MinuteRes);
+}
+
+message MinuteReq {
+    string start = 1;
+    string end = 2;
+}
+
+message MinuteRes {
+    string message = 1;
+}
